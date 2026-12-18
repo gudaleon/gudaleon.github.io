@@ -1,4 +1,4 @@
-const DASHBOARD_DATA = {
+window.DASHBOARD_DATA = {
   updated: "2026-12-18",
   corpus: {
     n: 251,
