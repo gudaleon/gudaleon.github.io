@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI in Environmental Faculty Hiring | Alex Neumann</title>
+  <meta name="description" content="A research dashboard tracking how artificial intelligence is changing environmental science, water resources and environmental engineering faculty hiring in Fall 2026.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="https://github.com/gudaleon">Alex Neumann</a>
+      <div class="navlinks">
+        <a href="#evidence">Evidence</a>
+        <a href="#signals">Signals</a>
+        <a href="#disciplines">Disciplines</a>
+        <a href="#methods">Methods</a>
+        <a href="https://github.com/gudaleon/gudaleon.github.io">Repository</a>
+      </div>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Research dashboard · Fall 2026</p>
+        <h1>AI in Environmental Faculty Hiring</h1>
+        <p class="lede">How are artificial intelligence requirements changing faculty searches in environmental science, water resources, earth systems and environmental engineering? This dashboard separates verified market evidence from a fit-scouted monitoring corpus, and it keeps the limits in view.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#evidence">See the evidence</a>
+          <a class="button" href="#methods">Read the limits first</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Headline result">
+        <span class="card-label">Verified denominator, Window 1</span>
+        <strong>40.4%</strong>
+        <p>of verified North American postings named AI as a desired area or as the hire's central identity.</p>
+        <small>23 of 57 postings · Wilson 95% interval 28.6% to 53.3% · a verified floor, not a census</small>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="kpis" aria-label="Key numbers">
+      <article><span>Scouted corpus</span><strong id="kpi-corpus">251</strong><small>postings coded to December 18, 2026</small></article>
+      <article><span>Corpus AI-named</span><strong id="kpi-corpus-share">29.5%</strong><small>74 of 251; fit-scouted, not a market sample</small></article>
+      <article><span>Window 2 verified</span><strong>25.6%</strong><small>11 of 43 North American postings</small></article>
+      <article><span>Coding-basis shift</span><strong>+12.1 pts</strong><small>summary coding to full-text coding on the same 99 postings</small></article>
+    </section>
+
+    <section id="evidence" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Evidence, kept separate</p>
+        <h2>Three samples. Three different jobs.</h2>
+        <p>The dashboard does not pool unlike samples. The denominator studies estimate what can be verified from faculty job boards. The scouted corpus tracks signals in postings selected for one researcher's fit. The bridge shows why the coding basis must be stated before any percentage is believed.</p>
+      </div>
+      <div class="grid three">
+        <article class="panel accent-blue">
+          <h3>Verified denominator</h3>
+          <p class="big-number">40.4%</p>
+          <p>Window 1, October 5 to November 10, 2026. Full-text coding of 57 North American postings found on the study boards.</p>
+          <ul>
+            <li>Research-intensive institutions: 59.4%</li>
+            <li>Primarily-undergraduate institutions: 0 of 11</li>
+            <li>Teaching-focused institutions: 0 of 3</li>
+          </ul>
+        </article>
+        <article class="panel accent-teal">
+          <h3>Scouted monitoring corpus</h3>
+          <p class="big-number">29.5%</p>
+          <p>251 postings in the live corpus to December 18, 2026. It is deliberately biased toward the monitor's fit, so it is a signal instrument, not a market estimate.</p>
+          <div id="corpus-donut" class="donut-wrap" aria-label="Corpus level distribution chart"></div>
+          <div id="corpus-legend" class="legend"></div>
+        </article>
+        <article class="panel accent-amber">
+          <h3>The coding bridge</h3>
+          <p class="big-number">27.3% → 39.4%</p>
+          <p>On the same 99 corpus postings, coding from short scout summaries gave 27.3% AI-named. Coding the full posting text gave 39.4%. Thirty-two of 99 codes changed.</p>
+          <div id="bridge-chart" class="mini-chart"></div>
+          <p class="note">A job-ad percentage without a stated coding basis is not yet a finding.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="section-head">
+        <p class="eyebrow">Two denominator windows</p>
+        <h2>The second window does not show a fall.</h2>
+        <p>Window 2 looks lower at first glance. Its interval overlaps Window 1, and the realised samples differ in board mix, subfield mix, institutional mix and December syndication. The honest result is therefore no direction claim.</p>
+      </div>
+      <div class="panel wide">
+        <div id="window-chart" class="window-chart"></div>
+        <div class="comparison-table-wrap">
+          <table>
+            <thead><tr><th>Window</th><th>Published dates</th><th>North America N</th><th>AI-named</th><th>Share</th><th>95% interval</th></tr></thead>
+            <tbody>
+              <tr><td>Window 1</td><td>October 5 to November 10, 2026</td><td>57</td><td>23</td><td>40.4%</td><td>28.6% to 53.3%</td></tr>
+              <tr><td>Window 2</td><td>November 11 to December 15, 2026</td><td>43</td><td>11</td><td>25.6%</td><td>14.9% to 40.2%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="warning"><strong>Composition warning:</strong> Chronicle supplied 5 of 57 records in Window 1 and 16 of 43 in Window 2. Several December Chronicle records were syndicated searches with earlier consideration dates, so a December board date does not prove a December search launch.</p>
+      </div>
+      <div class="grid two">
+        <article class="panel">
+          <div class="panel-head"><h3>Where AI was named, Window 1</h3><div class="segmented" role="group" aria-label="Breakdown selector"><button class="active" data-breakdown="strata">Institution</button><button data-breakdown="subfields">Subfield</button></div></div>
+          <div id="breakdown-chart" class="bar-chart"></div>
+          <p class="note" id="breakdown-note">The Window 1 pattern is bimodal: AI naming concentrates in research-intensive institutions and is absent from the small primarily-undergraduate and teaching-focused cells.</p>
+        </article>
+        <article class="panel">
+          <h3>What Window 2 can support</h3>
+          <ul class="check-list">
+            <li>AI naming remained present in a substantial minority of verified postings.</li>
+            <li>All four geospatial, data science and AI-systems records were AI-named.</li>
+            <li>Earth systems supplied the largest subfield cell, 15 records with 5 AI-named.</li>
+            <li>No stratum ordering can be claimed from the small non-research-intensive cells.</li>
+            <li>The pooled lesson is methodological: capture route changes the sample before it changes the answer.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="signals" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Weekly monitoring</p>
+        <h2>Signals move before the market can be measured.</h2>
+        <p>The weekly capture is coded from scout summaries, the basis the bridge showed to be noisy. It is used to spot emerging language and methods early, not to estimate the whole market.</p>
+      </div>
+      <div class="grid two">
+        <article class="panel">
+          <h3>AI-named share by weekly capture</h3>
+          <div id="capture-chart" class="line-chart"></div>
+          <p class="note">The December 18 capture was weighted toward teaching, lectureship and traditional disciplinary hires. A capture share is a property of that week's scouting, not a market trend by itself.</p>
+        </article>
+        <article class="panel">
+          <h3>Current signal queue</h3>
+          <div class="signal-list">
+            <div class="signal"><span class="signal-tag red">Build</span><div><h4>Digital twins</h4><p>For two consecutive captures, an independent one-term cross-check found a digital-twin-centred engineering hire that the scout had missed. The pickup is a named, updating watershed digital twin built from SWAT+P and SPARROW with uncertainty quantification carried on it.</p></div></div>
+            <div class="signal"><span class="signal-tag orange">Build</span><div><h4>GeoAI as a job title</h4><p>The December 11 capture carried GeoAI in four postings at text level and three at framing level, including searches at Cincinnati, Saint Louis University, UNC-Chapel Hill and McGill. The pickup is one named GeoAI product with a documented satellite or land-cover input.</p></div></div>
+            <div class="signal"><span class="signal-tag blue">Name</span><div><h4>Climate risk enters the framing</h4><p>On December 18, “climate risk” appeared at framing level for the first time in the corpus, in a University of Bristol climate risk and adaptation posting. The underlying substance already exists in the monitor's record; the vocabulary now needs naming.</p></div></div>
+            <div class="signal"><span class="signal-tag teal">Watch</span><div><h4>Remote sensing stays present</h4><p>Remote sensing appeared at text level in four postings in each of the December 11 and December 18 captures. A documented remote-sensing and machine-learning workflow would serve both the GeoAI and the remote-sensing signals.</p></div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="disciplines" class="section alt">
+      <div class="section-head">
+        <p class="eyebrow">Subject disciplines</p>
+        <h2>The vocabulary is present. The framing is still rare.</h2>
+        <p>Framing level means the discipline names the hire's own identity. Text level means the word appears anywhere in the posting's preserved text. The two measurements are related, but they are not interchangeable.</p>
+      </div>
+      <div class="panel wide">
+        <h3>Target disciplines across the 251-posting corpus</h3>
+        <div id="discipline-chart" class="discipline-chart"></div>
+        <p class="note">Running totals to December 18, 2026. Environmental economics remains at zero at both levels. The pattern supports a careful sentence: sustainability and resilience language is common as context, and still uncommon as the ordinary framing of a faculty search.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <p class="eyebrow">Academia and practice</p>
+        <h2>Both sides meet at validation.</h2>
+        <p>The companion scan of engineering practice found faster deployment in low-liability work, while academia is rewriting hiring identities sooner. Neither side has delegated professional responsibility to a model.</p>
+      </div>
+      <div class="grid three">
+        <article class="panel"><h3>Practice deploys first, at the edges</h3><p class="big-number">81% vs 36%</p><p>In the American Council of Engineering Companies' 2025 reporting, AI use reached 81% of firms in marketing and sales, against 36% in design and project delivery.</p></article>
+        <article class="panel"><h3>No stamped-design shortcut</h3><p class="big-number">0</p><p>No shipped prompt-to-stamped-design product was found. Professional guidance across the surveyed regulators keeps responsible charge, signing and sealing with the licensed engineer.</p></article>
+        <article class="panel"><h3>The scarce human work</h3><p class="big-number">Verify</p><p>As code generation becomes cheaper, the human contribution moves upward: design the modelling framework, direct the tools, assemble the forcing functions and scenarios, and validate the result.</p></article>
+      </div>
+    </section>
+
+    <section id="methods" class="section alt">
+      <div class="grid two">
+        <article class="panel">
+          <h3>How the monitoring works</h3>
+          <ul class="check-list">
+            <li>One term, one search. Method lanes and discipline lanes are searched separately, never collapsed into one narrowing query.</li>
+            <li>Category enumeration runs beside keyword search on the large boards, because relevance-ranked keyword results do not enumerate a market.</li>
+            <li>The posting's own published date and cycle year govern window membership. Aggregator republication is not a new posting.</li>
+            <li>Every capture ends with a miss audit against an independent route, and the search protocol is amended in the same run.</li>
+            <li>Framing level and text level are coded and reported separately for every target discipline.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>What this dashboard cannot claim</h3>
+          <ul class="cross-list">
+            <li>No census-grade market rate. Each denominator is a verified floor under stated capture limits.</li>
+            <li>The net bias cannot be signed: keyword discoverability pushes one way, and known AI-named misses push the other.</li>
+            <li>No Fall 2025 rate exists, because that window cannot be reconstructed to a denominator from the surviving sources.</li>
+            <li>The scouted corpus is not a market sample and must never be quoted as hiring volume.</li>
+            <li>Two adjacent windows do not make a trend when their composition differs materially.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="coding-key panel wide">
+        <h3>Coding key</h3>
+        <div class="levels">
+          <div><strong>Level 0</strong><span>No AI, machine-learning or data expectation named.</span></div>
+          <div><strong>Level 1</strong><span>Computational, modelling or data work expected, with no AI named.</span></div>
+          <div><strong>Level 2</strong><span>AI is a named desired area.</span></div>
+          <div><strong>Level 3</strong><span>AI is the hire's central identity.</span></div>
+          <div><strong>Tier 4 flag</strong><span>An orthogonal teaching or deployment duty, such as an AI-in-teaching statement or AI course duties. It is a flag, not a fifth level.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>AI in Environmental Faculty Hiring</strong> is a research monitoring dashboard by Alex Neumann, Earth System Modeller, University of Toronto.</p>
+    <p>Last updated December 18, 2026. Data and methods are summarised from the AI Academia Scan record. Percentages are shown with their sample and coding basis; where a figure is a floor, the dashboard says so.</p>
+    <p><a href="https://github.com/gudaleon">GitHub profile</a> · <a href="https://orcid.org/0000-0003-1590-8516">ORCID 0000-0003-1590-8516</a> · <a href="https://github.com/gudaleon/gudaleon.github.io">Dashboard repository</a></p>
+  </footer>
+</body>
+</html>
